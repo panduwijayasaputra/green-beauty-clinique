@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green Beauty Clinique — Klinik Estetika di Tanjungpinang sejak 2006</title>
+  <meta name="description" content="Green Beauty Clinique — klinik estetika di Tanjungpinang sejak 2006, dipimpin dr. Maya Suryanti. Terakreditasi Paripurna Kemenkes. Skin booster, HIFU, Botox, PICO laser, thread lift. Konsultasi via WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "Green Beauty Clinique",
+    "foundingDate": "2006",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Arah Tj. Uban Km. 11, Ruko Central Kencana No. 8-9",
+      "addressLocality": "Tanjungpinang Timur, Kota Tanjungpinang",
+      "addressRegion": "Kepulauan Riau",
+      "postalCode": "29122",
+      "addressCountry": "ID"
+    },
+    "sameAs": [
+      "https://www.instagram.com/green_beautyclinique/",
+      "https://www.facebook.com/greenbeautyclinique/",
+      "https://www.tiktok.com/@greenbeautyclinique"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ======= Utility topbar (layout: inspo topbar) ======= -->
+  <div class="topbar">
+    <p class="topbar__note">Klinik estetika di Tanjungpinang &middot; sejak 2006</p>
+    <a class="topbar__wa" href="https://wa.me/message/4WDBKUUAPF7WF1" target="_blank" rel="noopener">Konsultasi via WhatsApp</a>
+  </div>
+
+  <!-- ======= Nav ======= -->
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a class="wordmark" href="#top" aria-label="Green Beauty Clinique">
+        <!-- IMAGE SLOT: assets/logo.png — see docs/required-assets.md (wordmark currently rendered as styled text) -->
+        <span class="wordmark__green">GREEN</span>
+        <span class="wordmark__sub">Beauty Clinique</span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Navigasi utama">
+        <a href="#tentang">Tentang</a>
+        <a href="#perawatan">Perawatan</a>
+        <a href="#kenapa">Kenapa GREEN</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#lokasi">Lokasi</a>
+        <a class="btn btn--solid btn--nav" href="https://wa.me/message/4WDBKUUAPF7WF1" target="_blank" rel="noopener">Buat Janji</a>
+      </nav>
+      <button class="nav__burger" id="navBurger" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =========================================================
+         VARIANT A — Cinematic video hero.
+         Added alongside the original hero below; neither replaces
+         the other. Delete whichever section loses.
+         Video: assets/hero-cinematic.mp4 — interim stock
+         (Pexels 4264902, free license). Not GREEN's own clinic.
+         ========================================================= -->
+    <section class="cine" id="cine">
+      <div class="cine__media">
+        <!-- hero-cinematic.mp4 — delivered 1920×1080, 10s, muted loop; poster 1920×1080 -->
+        <video class="cine__video" id="cineVideo"
+          poster="assets/hero-cinematic-poster.jpg"
+          autoplay muted loop playsinline preload="metadata"
+          aria-label="Cuplikan perawatan laser wajah di klinik estetika">
+          <source src="assets/hero-cinematic-720.mp4" type="video/mp4" media="(max-width: 860px)">
+          <source src="assets/hero-cinematic.mp4" type="video/mp4">
+        </video>
+        <div class="cine__scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="cine__inner">
+        <p class="eyebrow cine__eyebrow">Green Beauty Clinique &middot; Tanjungpinang</p>
+        <!-- space before <br> so the words stay separated when the break is
+             suppressed on narrow screens -->
+        <h1 class="cine__title">Be the best version <br>of yourself, <em>every day.</em></h1>
+        <p class="cine__sub">Klinik estetika yang dipimpin dokter — merawat kulit warga
+          Tanjungpinang sejak 2006.</p>
+        <div class="cine__cta">
+          <a class="btn btn--solid" href="https://wa.me/message/4WDBKUUAPF7WF1" target="_blank" rel="noopener">Konsultasi via WhatsApp</a>
+          <a class="btn btn--ghostlight" href="#perawatan">Lihat Perawatan</a>
+        </div>
+        <ul class="cine__facts">
+          <li><span>2006</span>Tahun berdiri</li>
+          <li><span>Paripurna</span>Akreditasi Kemenkes</li>
+          <li><span>20</span>Tahun pengalaman</li>
+        </ul>
+      </div>
+
+      <button class="cine__toggle" id="cineToggle" type="button" aria-pressed="true"
+        aria-label="Jeda video latar">
+        <span class="cine__toggle-icon" aria-hidden="true"></span>
+      </button>
+
+      <a class="cine__scroll" href="#tentang" aria-label="Gulir ke bawah">
+        <span aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ======= Hero — VARIANT B (static, copy left / photo right) =======
+         HIDDEN, not deleted. The cinematic hero above is the live one.
+         Remove the `hidden` attribute to bring this back and hide that one.
+         While hidden, assets/hero-treatment.jpg is unused by the page.
+         ================================================================= -->
+    <section class="hero" hidden>
+      <div class="hero__inner">
+        <div class="hero__copy reveal">
+          <p class="eyebrow">Green Beauty Clinique &middot; Tanjungpinang</p>
+          <h1 class="hero__title">Be the best version of&nbsp;yourself, <em>every day.</em></h1>
+          <p class="hero__sub">Klinik estetika yang dipimpin dokter — merawat kulit warga
+            Tanjungpinang sejak 2006. Konsultasi dengan dokter dulu, baru treatment.</p>
+          <div class="hero__chips">
+            <span class="chip">Sejak 2006</span>
+            <span class="chip">Terakreditasi Paripurna Kemenkes</span>
+            <span class="chip">Dipimpin dr. Maya Suryanti</span>
+          </div>
+          <div class="hero__cta">
+            <a class="btn btn--solid" href="https://wa.me/message/4WDBKUUAPF7WF1" target="_blank" rel="noopener">Konsultasi via WhatsApp</a>
+            <a class="btn btn--ghost" href="#perawatan">Lihat Perawatan</a>
+          </div>
+          <p class="hero__note">Booking melalui WhatsApp — tautan resmi dari Instagram
+            <a href="https://www.instagram.com/green_beautyclinique/" target="_blank" rel="noopener">@green_beautyclinique</a></p>
+        </div>
+        <div class="hero__media reveal">
+          <!-- hero-treatment.jpg — interim stock (Pexels 30809944), delivered 1200×1500; replace with real GREEN photo, box stays unchecked -->
+          <img class="media-img media-img--tall" src="assets/hero-treatment.jpg"
+            alt="Terapis memberikan perawatan wajah di klinik estetika" width="1200" height="1500">
+          <div class="hero__badge">
+            <span class="hero__badge-num">20</span>
+            <span class="hero__badge-txt">tahun merawat<br>kulit Tanjungpinang</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Trust strip (layout: inspo 3-icon strip) ======= -->
+    <section class="trust">
+      <div class="trust__inner">
+        <div class="trust__item reveal">
+          <span class="trust__icon" aria-hidden="true">&#10047;</span>
+          <div>
+            <h3>Terakreditasi Paripurna</h3>
+            <p>Akreditasi Kemenkes RI No. YM.02.01/D/46373/2024, berlaku s.d. 14 November 2029.</p>
+          </div>
+        </div>
+        <div class="trust__item reveal">
+          <span class="trust__icon" aria-hidden="true">&#10047;</span>
+          <div>
+            <h3>Dipimpin dokter</h3>
+            <p>dr. Maya Suryanti, dipl. CIBTAC, M.Kes (Estetik) — pemilik sekaligus dokter klinik.</p>
+          </div>
+        </div>
+        <div class="trust__item reveal">
+          <span class="trust__icon" aria-hidden="true">&#10047;</span>
+          <div>
+            <h3>Sejak 2006</h3>
+            <p>Dua puluh tahun melayani perawatan kulit dan estetika di Tanjungpinang.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= About / founder (layout: inspo founder letter-card + portrait) ======= -->
+    <section class="about" id="tentang">
+      <div class="about__inner">
+        <div class="about__media reveal">
+          <!-- founder-portrait.png — delivered 1003×1568 (checklist says .jpg, 4:5).
+               AI image-to-image render, pending dr. Maya's consent — see the ⚠ note
+               in docs/required-assets.md before this goes live. -->
+          <img class="media-img media-img--tall" src="assets/founder-portrait.png"
+            alt="Potret dr. Maya Suryanti, pemilik dan dokter Green Beauty Clinique, mengenakan jas dokter di ruang klinik"
+            width="1003" height="1568" loading="lazy">
+        </div>
+        <div class="about__card reveal">
+          <p class="eyebrow">Tentang GREEN</p>
+          <h2>Dua puluh tahun, satu prinsip:<br><em>konsultasi dokter dulu.</em></h2>
+          <p>Green Beauty Clinique berdiri di Tanjungpinang pada 2006 dan dipimpin langsung
+            oleh <strong>dr. Maya Suryanti</strong>, dipl. CIBTAC, M.Kes (Estetik). Setiap
+            perawatan diawali konsultasi dokter, sehingga treatment yang dipilih sesuai
+            kondisi kulit — bukan sekadar tren.</p>
+          <p>Pada 2024, klinik ini menerima <strong>akreditasi Paripurna</strong> — jenjang
+            tertinggi penilaian fasilitas pelayanan kesehatan dari Kementerian Kesehatan RI.</p>
+          <blockquote class="about__tag">&ldquo;20 Years of Glowing Confidence&rdquo;</blockquote>
+          <a class="btn btn--ghost" href="https://www.instagram.com/dr.mayasuryanti/" target="_blank" rel="noopener">Profil dr. Maya di Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Stats (layout: inspo big-number stats row) ======= -->
+    <section class="stats">
+      <div class="stats__inner">
+        <div class="stat reveal"><span class="stat__num">2006</span><span class="stat__label">tahun berdiri</span></div>
+        <div class="stat reveal"><span class="stat__num">20</span><span class="stat__label">tahun pengalaman</span></div>
+        <div class="stat reveal"><span class="stat__num">Paripurna</span><span class="stat__label">akreditasi Kemenkes 2024&ndash;2029</span></div>
+        <div class="stat reveal"><span class="stat__num">3.800+</span><span class="stat__label">unggahan edukasi &amp; hasil di Instagram</span></div>
+      </div>
+    </section>
+
+    <!-- ======= Treatments (layout: inspo card grid) ======= -->
+    <section class="services" id="perawatan">
+      <div class="services__head reveal">
+        <p class="eyebrow">Perawatan</p>
+        <h2>Perawatan estetika <em>yang dipilih bersama dokter</em></h2>
+        <p class="services__lede">Menu perawatan GREEN — dari facial hingga advanced aesthetic
+          treatment. Harga terbaru dan promo bulan berjalan tersedia melalui WhatsApp.</p>
+      </div>
+      <div class="services__grid">
+        <article class="svc reveal">
+          <!-- treatment-injectables.jpg — interim stock (Pexels 7582568), delivered 1200×900; box stays unchecked -->
+          <img class="media-img media-img--card" src="assets/treatment-injectables.jpg"
+            alt="Prosedur injeksi estetika dengan jarum halus" width="1200" height="900" loading="lazy">
+          <h3>Injectables</h3>
+          <p>Botox (upper face, baby botox, masseter) &middot; Meso &middot; Meso DNA Salmon</p>
+        </article>
+        <article class="svc reveal">
+          <!-- treatment-booster.jpg — interim stock (Pexels 30229020), delivered 1200×900; box stays unchecked -->
+          <img class="media-img media-img--card" src="assets/treatment-booster.jpg"
+            alt="Pipet serum dengan cairan booster kulit" width="1200" height="900" loading="lazy">
+          <h3>Booster &amp; Regeneratif</h3>
+          <p>Skin Booster &middot; Booster Exosome &middot; Collagen Stimulator &middot; Melano Bright Booster</p>
+        </article>
+        <article class="svc reveal">
+          <!-- treatment-laser.jpg — interim stock (Pexels 5619456), delivered 1200×900; box stays unchecked -->
+          <img class="media-img media-img--card" src="assets/treatment-laser.jpg"
+            alt="Perawatan laser wajah dengan kacamata pelindung" width="1200" height="900" loading="lazy">
+          <h3>Laser</h3>
+          <p>PICO Laser &middot; PICO Bright &middot; Silky Pro Laser</p>
+        </article>
+        <article class="svc reveal">
+          <!-- treatment-lifting.jpg — interim stock (Pexels 6963143), delivered 1200×900; box stays unchecked -->
+          <img class="media-img media-img--card" src="assets/treatment-lifting.jpg"
+            alt="Alat gua sha dan roller wajah di atas marmer" width="1200" height="900" loading="lazy">
+          <h3>Lifting &amp; Kontur</h3>
+          <p>HIFU &middot; Thread Lift &middot; Green Glow Lift &middot; Fat Control &middot; Lip Treatment</p>
+        </article>
+        <article class="svc reveal">
+          <!-- treatment-facial.jpg — interim stock (Pexels 37229301), delivered 1200×900; box stays unchecked -->
+          <img class="media-img media-img--card" src="assets/treatment-facial.jpg"
+            alt="Pengaplikasian masker wajah dengan kuas" width="1200" height="900" loading="lazy">
+          <h3>Facial &amp; Peel</h3>
+          <p>Glass Skin Peel &middot; Celskin Treatment &middot; Perawatan jerawat &middot; Subsisi + EGF Serum</p>
+        </article>
+        <article class="svc svc--cta reveal">
+          <h3>Belum yakin mulai dari mana?</h3>
+          <p>Ceritakan kondisi kulitmu — dokter akan merekomendasikan treatment yang sesuai.</p>
+          <a class="btn btn--solid" href="https://wa.me/message/4WDBKUUAPF7WF1" target="_blank" rel="noopener">Tanya via WhatsApp</a>
+        </article>
+      </div>
+      <p class="services__pricenote reveal">Daftar harga sedang disiapkan untuk halaman ini.
+        Sementara itu, harga &amp; promo bulan ini bisa ditanyakan melalui
+        <a href="https://wa.me/message/4WDBKUUAPF7WF1" target="_blank" rel="noopener">WhatsApp</a>
+        atau dilihat di Instagram
+        <a href="https://www.instagram.com/green_beautyclinique/" target="_blank" rel="noopener">@green_beautyclinique</a>.</p>
+    </section>
+
+    <!-- ======= Signature spotlight (layout: inspo numbered-benefit block) ======= -->
+    <section class="signature">
+      <div class="signature__inner">
+        <div class="signature__copy reveal">
+          <p class="eyebrow">Signature</p>
+          <h2>Glass Skin Peel</h2>
+          <p class="signature__lede">Perawatan peeling eksklusif dari GREEN untuk kulit yang
+            lebih halus, cerah, dan glowing.</p>
+          <ol class="signature__list">
+            <li><span>01</span>Mencerahkan kulit — tampak lebih cerah dan glowing</li>
+            <li><span>02</span>Mengatasi kulit kusam — mengangkat sel kulit mati</li>
+            <li><span>03</span>Memperhalus tekstur kulit — lebih halus dan merata</li>
+            <li><span>04</span>Mengecilkan tampilan pori-pori</li>
+            <li><span>05</span>Menyamarkan bekas jerawat dan flek</li>
+          </ol>
+          <a class="btn btn--solid" href="https://wa.me/message/4WDBKUUAPF7WF1" target="_blank" rel="noopener">Jadwalkan Glass Skin Peel</a>
+        </div>
+        <div class="signature__media reveal">
+          <!-- glass-skin-peel.jpg — interim stock (Pexels 30809947), delivered 1200×1500; box stays unchecked -->
+          <img class="media-img media-img--tall" src="assets/glass-skin-peel.jpg"
+            alt="Perawatan peeling wajah di klinik dengan sarung tangan medis" width="1200" height="1500" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Why GREEN (layout: inspo feature cards) ======= -->
+    <section class="why" id="kenapa">
+      <div class="why__head reveal">
+        <p class="eyebrow">Kenapa GREEN</p>
+        <h2>Yang membuat pasien <em>kembali lagi</em></h2>
+      </div>
+      <div class="why__grid">
+        <div class="why__card reveal">
+          <h3>Akreditasi Paripurna</h3>
+          <p>Terakreditasi jenjang tertinggi oleh Kemenkes RI (sertifikat No.
+            YM.02.01/D/46373/2024, berlaku hingga November 2029).</p>
+          <!-- IMAGE SLOT: assets/accreditation-certificate.jpg — see docs/required-assets.md -->
+        </div>
+        <div class="why__card reveal">
+          <h3>Dokter yang menangani</h3>
+          <p>Konsultasi dan tindakan diawasi langsung dr. Maya Suryanti,
+            dipl. CIBTAC, M.Kes (Estetik).</p>
+        </div>
+        <div class="why__card reveal">
+          <h3>Berpengalaman sejak 2006</h3>
+          <p>Dua dekade merawat kulit — dari facial klasik hingga advanced
+            aesthetic treatment masa kini.</p>
+        </div>
+        <div class="why__card reveal">
+          <h3>Promo setiap bulan</h3>
+          <p>Kalender promo bulanan yang rutin — ikuti Instagram
+            @green_beautyclinique agar tidak terlewat.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Testimonials (layout: inspo quote cards) ======= -->
+    <section class="testi" id="testimoni">
+      <div class="testi__head reveal">
+        <p class="eyebrow">Testimoni</p>
+        <h2>Apa kata mereka <em>di Instagram</em></h2>
+      </div>
+      <!-- Auto-scrolling testimonial columns.
+           Only 3 verified quotes exist (business-context.md §6), so the
+           columns repeat them in different orders at different speeds.
+           No invented quotes, names, roles, or avatar photos: avatars are
+           initial monograms, never stock faces. -->
+      <div class="tcols reveal" id="tcols">
+        <div class="tcol">
+          <div class="tcol__track" style="--tcol-duration: 34s">
+            <figure class="tcard">
+              <blockquote>&ldquo;Tempat treatment cozy, dokter &amp; terapis ramah, promo tiap bulan selalu ada! Recommended banget&rdquo;</blockquote>
+              <figcaption class="tcard__who">
+                <span class="tcard__avatar" aria-hidden="true">PG</span>
+                <span class="tcard__meta"><strong>Pasien GREEN</strong><span>Instagram &middot; September 2025</span></span>
+              </figcaption>
+            </figure>
+            <figure class="tcard">
+              <blockquote>&ldquo;Selalu puas treatment di sini, hasilnya bagus, tempatnya nyaman, kakak-kakaknya baik ramah&rdquo;</blockquote>
+              <figcaption class="tcard__who">
+                <span class="tcard__avatar" aria-hidden="true">D</span>
+                <span class="tcard__meta"><strong>@dessynataliirwn</strong><span>Instagram &middot; 2026</span></span>
+              </figcaption>
+            </figure>
+            <figure class="tcard">
+              <blockquote>&ldquo;Puas banget treatment di sini&rdquo;</blockquote>
+              <figcaption class="tcard__who">
+                <span class="tcard__avatar" aria-hidden="true">X</span>
+                <span class="tcard__meta"><strong>@xeesoojin</strong><span>Instagram &middot; 2025</span></span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="tcol tcol--md">
+          <div class="tcol__track" style="--tcol-duration: 42s">
+            <figure class="tcard">
+              <blockquote>&ldquo;Selalu puas treatment di sini, hasilnya bagus, tempatnya nyaman, kakak-kakaknya baik ramah&rdquo;</blockquote>
+              <figcaption class="tcard__who">
+                <span class="tcard__avatar" aria-hidden="true">D</span>
+                <span class="tcard__meta"><strong>@dessynataliirwn</strong><span>Instagram &middot; 2026</span></span>
+              </figcaption>
+            </figure>
+            <figure class="tcard">
+              <blockquote>&ldquo;Puas banget treatment di sini&rdquo;</blockquote>
+              <figcaption class="tcard__who">
+                <span class="tcard__avatar" aria-hidden="true">X</span>
+                <span class="tcard__meta"><strong>@xeesoojin</strong><span>Instagram &middot; 2025</span></span>
+              </figcaption>
+            </figure>
+            <figure class="tcard">
+              <blockquote>&ldquo;Tempat treatment cozy, dokter &amp; terapis ramah, promo tiap bulan selalu ada! Recommended banget&rdquo;</blockquote>
+              <figcaption class="tcard__who">
+                <span class="tcard__avatar" aria-hidden="true">PG</span>
+                <span class="tcard__meta"><strong>Pasien GREEN</strong><span>Instagram &middot; September 2025</span></span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="tcol tcol--lg">
+          <div class="tcol__track" style="--tcol-duration: 38s">
+            <figure class="tcard">
+              <blockquote>&ldquo;Puas banget treatment di sini&rdquo;</blockquote>
+              <figcaption class="tcard__who">
+                <span class="tcard__avatar" aria-hidden="true">X</span>
+                <span class="tcard__meta"><strong>@xeesoojin</strong><span>Instagram &middot; 2025</span></span>
+              </figcaption>
+            </figure>
+            <figure class="tcard">
+              <blockquote>&ldquo;Tempat treatment cozy, dokter &amp; terapis ramah, promo tiap bulan selalu ada! Recommended banget&rdquo;</blockquote>
+              <figcaption class="tcard__who">
+                <span class="tcard__avatar" aria-hidden="true">PG</span>
+                <span class="tcard__meta"><strong>Pasien GREEN</strong><span>Instagram &middot; September 2025</span></span>
+              </figcaption>
+            </figure>
+            <figure class="tcard">
+              <blockquote>&ldquo;Selalu puas treatment di sini, hasilnya bagus, tempatnya nyaman, kakak-kakaknya baik ramah&rdquo;</blockquote>
+              <figcaption class="tcard__who">
+                <span class="tcard__avatar" aria-hidden="true">D</span>
+                <span class="tcard__meta"><strong>@dessynataliirwn</strong><span>Instagram &middot; 2026</span></span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <p class="testi__note reveal">Kutipan dari unggahan &amp; komentar publik di Instagram
+        <a href="https://www.instagram.com/green_beautyclinique/" target="_blank" rel="noopener">@green_beautyclinique</a>.</p>
+    </section>
+
+    <!-- ======= Promo band (layout: inspo chevron CTA band) ======= -->
+    <section class="promo">
+      <div class="promo__inner">
+        <div class="promo__media reveal">
+          <!-- promo-current.jpg — GREEN's own anniversary artwork, lifted from their
+               Instagram grid (references/ig-visual.png). Low-res source: 1080×1080
+               upscaled from a ~313px tile. Request the original from the client. -->
+          <img class="media-img media-img--square" src="assets/promo-current.jpg"
+            alt="Materi promo ulang tahun ke-20 Green Beauty Clinique — 20 Years of Glowing Confidence"
+            width="1080" height="1080" loading="lazy">
+        </div>
+        <div class="promo__copy reveal">
+          <p class="eyebrow eyebrow--light">Promo GREEN</p>
+          <h2>Ada promo baru <em>setiap bulan</em></h2>
+          <p>GREEN rutin menghadirkan promo bulanan dan flash sale — seperti kampanye
+            &ldquo;Green Glow Fest&rdquo; dan promo ulang tahun ke-20. Promo bulan ini akan
+            tampil di sini.</p>
+          <div class="promo__cta">
+            <a class="btn btn--gold" href="https://wa.me/message/4WDBKUUAPF7WF1" target="_blank" rel="noopener">Tanya Promo Bulan Ini</a>
+            <a class="btn btn--ghostlight" href="https://www.instagram.com/green_beautyclinique/" target="_blank" rel="noopener">Lihat di Instagram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Facility (layout: inspo 3-card gallery with captions) ======= -->
+    <section class="facility">
+      <div class="facility__head reveal">
+        <p class="eyebrow">Suasana Klinik</p>
+        <h2>Ruang yang <em>nyaman dan tenang</em></h2>
+      </div>
+      <div class="facility__grid">
+        <figure class="facility__card reveal">
+          <!-- clinic-reception.jpg — GREEN's own waiting area, from their Instagram
+               grid. Low-res: 1248×936 upscaled from a ~312px tile. -->
+          <img class="media-img media-img--card" src="assets/clinic-reception.jpg"
+            alt="Ruang tunggu Green Beauty Clinique dengan sofa hijau"
+            width="1248" height="936" loading="lazy">
+          <figcaption>Ruang tunggu</figcaption>
+        </figure>
+        <figure class="facility__card reveal">
+          <!-- clinic-treatment-room.jpg — GREEN's own laser room, from their Instagram
+               grid. Low-res: 1248×936 upscaled from a ~300px tile. -->
+          <img class="media-img media-img--card" src="assets/clinic-treatment-room.jpg"
+            alt="Terapis Green Beauty Clinique menyiapkan alat laser di ruang perawatan"
+            width="1248" height="936" loading="lazy">
+          <figcaption>Ruang perawatan &amp; alat laser</figcaption>
+        </figure>
+        <figure class="facility__card reveal">
+          <!-- clinic-glow-corner.jpg — GREEN's own Glow Photo Corner, from their
+               Instagram grid. Low-res: 1248×936 upscaled from a ~312px tile. -->
+          <img class="media-img media-img--card" src="assets/clinic-glow-corner.jpg"
+            alt="Glow Photo Corner Green Beauty Clinique dengan dekorasi bunga dan sofa hijau"
+            width="1248" height="936" loading="lazy">
+          <figcaption>Glow Photo Corner</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ======= FAQ ======= -->
+    <section class="faq">
+      <div class="faq__head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Pertanyaan yang <em>sering diajukan</em></h2>
+      </div>
+      <div class="faq__list reveal">
+        <details class="faq__item">
+          <summary>Bagaimana cara membuat janji?</summary>
+          <p>Melalui WhatsApp — tautan resmi klinik ada di tombol &ldquo;Konsultasi via
+            WhatsApp&rdquo; di halaman ini. Ceritakan keluhan kulitmu, tim GREEN akan
+            membantu menjadwalkan.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Apakah harus konsultasi dokter dulu?</summary>
+          <p>Ya — perawatan di GREEN diawali konsultasi dengan dokter agar treatment sesuai
+            kondisi kulit masing-masing pasien.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Jam berapa klinik buka?</summary>
+          <p>Jam operasional terbaru sedang dikonfirmasi untuk halaman ini — sementara itu,
+            silakan tanyakan melalui WhatsApp sebelum datang.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Di mana lokasi kliniknya?</summary>
+          <p>Ruko Central Kencana No. 8-9, Jl. Arah Tj. Uban Km. 11, Tanjungpinang Timur,
+            Kota Tanjungpinang, Kepulauan Riau — di jalur utama arah Tanjung Uban.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Apakah ada perawatan yang aman untuk ibu hamil/menyusui?</summary>
+          <p>Beberapa perawatan dapat disesuaikan — sampaikan kondisi kehamilan/menyusui saat
+            konsultasi agar dokter memilihkan treatment yang aman.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ======= Location (layout: inspo full-bleed map + floating card) ======= -->
+    <section class="map" id="lokasi">
+      <div class="map__frame" id="mapFrame">
+        <!-- Google's ?output=embed URL answers 404 + X-Frame-Options: SAMEORIGIN,
+             so it cannot be framed; the keyed Embed API needs an API key the
+             clinic doesn't have yet. OpenStreetMap frames without a key.
+             Coordinates decoded from the listing's plus code WGC6+XF and
+             reverse-geocoded to Jalan Tanjung Uban Lama. Swap this for
+             https://www.google.com/maps/embed/v1/place?key=... once a key exists. -->
+        <iframe id="gmap"
+          title="Peta lokasi Green Beauty Clinique"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=104.5052%2C0.9179%2C104.5172%2C0.9270&layer=mapnik&marker=0.922438%2C104.511188"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="map__fallback" id="mapFallback" hidden>
+          <p>Peta tidak dapat dimuat di perangkat ini.</p>
+        </div>
+      </div>
+      <div class="map__card reveal">
+        <p class="eyebrow">Lokasi</p>
+        <h3>Green Beauty Clinique</h3>
+        <address>
+          Ruko Central Kencana No. 8-9<br>
+          Jl. Arah Tj. Uban Km. 11, Tanjungpinang Timur<br>
+          Kota Tanjungpinang, Kepulauan Riau 29122
+        </address>
+        <p class="map__hours"><strong>Jam operasional:</strong> sedang dikonfirmasi —
+          hubungi WhatsApp sebelum berkunjung.</p>
+        <div class="map__cta">
+          <a class="btn btn--solid" href="https://www.google.com/maps/search/?api=1&query=0.922438%2C104.511188&query_place_id=ChIJARX2pKNt2TERG_Hut_P6eO8" target="_blank" rel="noopener">Buka di Google Maps</a>
+          <a class="btn btn--ghost" href="https://wa.me/message/4WDBKUUAPF7WF1" target="_blank" rel="noopener">Chat WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======= Footer ======= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="wordmark wordmark--footer">
+          <span class="wordmark__green">GREEN</span>
+          <span class="wordmark__sub">Beauty Clinique</span>
+        </span>
+        <p>Klinik estetika di Tanjungpinang sejak 2006.<br>
+          Terakreditasi Paripurna Kemenkes RI (2024&ndash;2029).</p>
+      </div>
+      <div class="footer__col">
+        <h4>Navigasi</h4>
+        <a href="#tentang">Tentang</a>
+        <a href="#perawatan">Perawatan</a>
+        <a href="#kenapa">Kenapa GREEN</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#lokasi">Lokasi</a>
+      </div>
+      <div class="footer__col">
+        <h4>Ikuti kami</h4>
+        <a href="https://www.instagram.com/green_beautyclinique/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/greenbeautyclinique/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.tiktok.com/@greenbeautyclinique" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://wa.me/message/4WDBKUUAPF7WF1" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <div class="footer__col">
+        <h4>Alamat</h4>
+        <address>
+          Ruko Central Kencana No. 8-9<br>
+          Jl. Arah Tj. Uban Km. 11<br>
+          Tanjungpinang Timur, Kepulauan Riau 29122
+        </address>
+      </div>
+    </div>
+    <p class="footer__legal">&copy; <span id="year"></span> Green Beauty Clinique &middot; Tanjungpinang</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
